@@ -32,4 +32,3 @@ Sample run:
 ## Result
 Successfully wrote a Python program that defines a function `result()` to compute the **modulo** of two numbers using the `%` operator. For the inputs 17 and 5, the output is 2.
 
-**Note:** If the second number is `0`, Python raises a `ZeroDivisionError`, because modulo by zero is undefined.
