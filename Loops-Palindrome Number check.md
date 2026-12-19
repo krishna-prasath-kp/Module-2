@@ -47,4 +47,3 @@ The number is not a palindrome
 ## Result
 Successfully wrote a Python program that uses a `while` loop to reverse the digits of a number and checks whether it is a **palindrome**. The input 121 is a palindrome, while 123 is not.
 
-**Note:** The exact wording of the printed message may differ in your lab's expected output, so check the sample output in your question before submitting.
