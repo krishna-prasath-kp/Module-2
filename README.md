@@ -1,7 +1,5 @@
 ## Krishna Prasath P (26017238)
 
-# Built-in Functions, Functions, Lambda and Loops in Python
-
 # 1. Built-in Functions: Binary Conversion Using Built-in Functions in Python
 
 ## 🎯 Aim
