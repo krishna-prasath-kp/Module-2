@@ -21,5 +21,3 @@ print(bin(a))
 
 ## Result
 Successfully wrote a Python program that converts the number **16** into its binary representation using the built-in `bin()` function.
-
-**Note:** `bin()` returns a string with the prefix `0b`, which marks the number as binary. To print only the digits, use `bin(a)[2:]`, which gives `10000`.
